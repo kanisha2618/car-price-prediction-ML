@@ -31,5 +31,5 @@ dataset link : https://www.kaggle.com/datasets/vijayaadithyanvg/car-price-predic
 
 **Real-World Use**
 
-  Helps used car sellers and buyers estimate fair prices
+  Helps used car sellers and buyers estimate fair prices,
   Can be used in car resale apps and websites
